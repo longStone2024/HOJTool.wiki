@@ -12,7 +12,7 @@ CLI 是使用 HOJTool 的一种方式，你需要在命令行中使用 `HOJToolC
 
 1. token 登录，token 包含了你的登录信息，你通常可以在浏览器的本地存储中找到它们。请注意：token 登录不会检查账户是否可用。
 
-![](https://github.com/longStone2024/imagels/blob/main/Screenshot%202025-07-19%20075120.png)
+![](https://lsnas.xyz/https://raw.githubusercontent.com/longStone2024/imagels/main/Screenshot%202025-07-19%20075120.png)
 
 2. 用户名/密码登录，使用 `-u` 或 `--username` 指定用户名，使用 `-p` 或 `--password` 指定密码。
 
