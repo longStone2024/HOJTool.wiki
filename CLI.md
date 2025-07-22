@@ -12,7 +12,9 @@ CLI 是使用 HOJTool 的一种方式，你需要在命令行中使用 `HOJToolC
 
 1. token 登录，token 包含了你的登录信息，你通常可以在浏览器的本地存储中找到它们。请注意：token 登录不会检查账户是否可用。
 
-![](https://lsnas.xyz/https://raw.githubusercontent.com/longStone2024/imagels/main/Screenshot%202025-07-19%20075120.png)
+![token 在哪里](https://lsnas.xyz/https://raw.githubusercontent.com/longStone2024/imagels/main/Screenshot%202025-07-19%20075120.png)
+
+同样的，这里的 token 也适用于 GUI 版本。
 
 2. 用户名/密码登录，使用 `-u` 或 `--username` 指定用户名，使用 `-p` 或 `--password` 指定密码。
 
@@ -52,6 +54,13 @@ CLI 是使用 HOJTool 的一种方式，你需要在命令行中使用 `HOJToolC
 
 和 HOJ 制作的点赞不同的是它没有限制次数。而如果你选择取消点赞，那么就算点赞数成为负数，对方也不会收到任何通知。 
 
+# 举报讨论
+
+基础命令 `HOJToolCLI.py report`
+
+使用 `-i` 或者 `--discussion-id` 来指定讨论 ID，使用 `--report-reason` 或者 `-t` 来设置原因。
+
+事实上，管理通常不会看举报，只是觉得这个漏洞很好玩而已。
 
 # 题目爬取操作
 
@@ -61,7 +70,7 @@ CLI 是使用 HOJTool 的一种方式，你需要在命令行中使用 `HOJToolC
 
 你可以使用 `-i` 来指定题目 ID。
 
-# 发布讨论才做
+# 发布讨论操作
 
 > 在 `1.2.0` 加入
 
