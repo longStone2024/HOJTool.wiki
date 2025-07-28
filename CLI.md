@@ -80,3 +80,65 @@ CLI 是使用 HOJTool 的一种方式，你需要在命令行中使用 `HOJToolC
 
 接下来，CLI 工具将会询问你许多问题，例如标题，介绍，头衔等。在你完成之后，你会收到提交成功的结果。
 
+# 讨论爬取操作
+
+> 在 `1.3.0` 加入
+
+基础命令：`HOJToolCLI.py record`
+
+> 在 `1.3.1` 之前，该命令格式为 `HOJToolCLI.py submissions`
+
+接着，参数如下：
+
+
+
+          
+# HOJToolCLI 提交记录查询命令参数说明文档
+
+## 命令格式
+```bash
+python HOJToolCLI.py records [参数选项]
+```
+
+## 参数详情
+
+### `--page`
+- **类型**：整数 (int)
+- **默认值**：1
+- **描述**：指定要查询的提交记录页码
+- **使用示例**：
+  ```bash
+  # 查询第2页的提交记录
+  python HOJToolCLI.py records --page 2
+  ```
+
+### `--limit`
+- **类型**：整数 (int)
+- **默认值**：30
+- **描述**：指定每页显示的提交记录数量
+- **使用示例**：
+  ```bash
+  # 每页显示50条记录
+  python HOJToolCLI.py records --limit 50
+  ```
+
+### `--only-mine`
+- **类型**：标志参数 (action='store_true')
+- **默认值**：False（不指定时）
+- **描述**：仅显示当前登录用户的提交记录
+
+### `--problem-id`
+- **类型**：字符串 (string)
+- **描述**：按题目ID过滤提交记录
+
+### `--author`
+- **类型**：字符串 (string)
+- **描述**：按作者用户名过滤提交记录
+
+### `--complete`
+- **类型**：标志参数 (action='store_true')
+- **默认值**：False（不指定时）
+- **描述**：获取完整的题目信息（包括题目描述等详细内容）
+
+**需要注意，使用 `--only-mine` 的优先级大于 `--author`，这是由 HOJ 所决定的。**
+        
